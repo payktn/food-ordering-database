@@ -2,7 +2,7 @@
 
 A MySQL database for an online food-ordering platform, filled by a Python script that cleans raw CSV files and checks the result.
 
-**MySQL 8 · Python · pandas · SQLAlchemy** | University team project, team of 6, 2026
+**MySQL 8 · Python · pandas · SQLAlchemy** | Team project, team of 6, 2026
 
 | 36,000 orders | 14 tables | 17 foreign keys | 6 triggers | 18 business queries |
 |---|---|---|---|---|
